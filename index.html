@@ -78,7 +78,7 @@ body {
 		</style>
 		<link id="-gd-engine-icon" rel="icon" type="image/png" href="index.icon.png" />
 <link rel="apple-touch-icon" href="index.apple-touch-icon.png"/>
-<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no"><style>html,body,#canvas{touch-action:none;}</style>
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no"><style>html,body,#canvas{touch-action:none;}</style><script>(function(){var lines=[],box=null;function show(t){lines.push(String(t).slice(0,160));if(lines.length>8)lines.shift();if(!box){box=document.createElement('pre');box.id='zr-log';box.style.cssText='position:fixed;left:0;right:0;bottom:0;margin:0;padding:6px;font:11px monospace;color:#9cf;background:rgba(0,0,0,.75);z-index:9;white-space:pre-wrap;pointer-events:none';(document.body||document.documentElement).appendChild(box);}box.textContent=lines.join('\n');}['log','warn','error'].forEach(function(k){var o=console[k];console[k]=function(){try{if(document.getElementById('status'))show(k+': '+Array.prototype.join.call(arguments,' '));}catch(e){}return o.apply(console,arguments);};});window.addEventListener('error',function(e){show('ERROR: '+e.message);});window.addEventListener('unhandledrejection',function(e){show('REJECT: '+(e.reason&&e.reason.message||e.reason));});setInterval(function(){if(box&&!document.getElementById('status')){box.remove();box=null;}},1000);var t0=Date.now();setInterval(function(){if(document.getElementById('status'))show('… still starting, '+Math.round((Date.now()-t0)/1000)+' s');},5000);})();</script>
 	</head>
 	<body>
 		<canvas id="canvas">
@@ -97,7 +97,7 @@ body {
 
 		<script src="index.js"></script>
 		<script>
-const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"ensureCrossOriginIsolationHeaders":false,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":94138992,"index.wasm":35376909},"focusCanvas":true,"gdextensionLibs":[]};
+const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"ensureCrossOriginIsolationHeaders":false,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":67211328,"index.wasm":35376909},"focusCanvas":true,"gdextensionLibs":[]};
 const GODOT_THREADS_ENABLED = false;
 const engine = new Engine(GODOT_CONFIG);
 
